@@ -55,7 +55,7 @@ O protótipo montado em cada fase do ciclo:
 | ![Protótipo depois do toque](images/tomada.jpeg) | ![Protótipo com a dose esquecida](images/esquecida.jpeg) |
 | Depois do toque, o ecrã mostra `Dose tomada!` e a contagem `OK:1 Falhas:1` | O LED azul acende, o buzzer apita e o ecrã mostra `DOSE ESQUECIDA!` |
 
-O vídeo da caixa a funcionar está em [`video/Video_SmartPill.mp4`](video/Video_SmartPill.mp4).
+
 
 ---
 
@@ -66,7 +66,7 @@ O vídeo da caixa a funcionar está em [`video/Video_SmartPill.mp4`](video/Video
 - [Apresentação (PowerPoint)](docs/Apresentacao_Smart_Pillbox.pptx)
 - [Proposta inicial (PDF)](docs/Proposta_SmartPillbox.pdf)
 - [Código](src/Code_SmartPillbox.ino)
-- [Vídeo](video/Video_SmartPill.mp4)
+- [Vídeo](video/Video_SmartPillbox.mp4)
 
 ```
 SmartPillbox/
@@ -85,7 +85,7 @@ SmartPillbox/
 │   ├── tomada.jpeg
 │   └── esquecida.jpeg
 └── video/
-    └── Video_SmartPill.mp4
+    └── Video_SmartPillbox.mp4
 ```
 
 
