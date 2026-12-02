@@ -62,7 +62,7 @@ O protótipo montado em cada fase do ciclo:
 ## 3. Documentos
 
 - [Relatório (Markdown)](docs/Relatorio_SmartPillbox.md)
-- [Relatório (Word)](docs/Relatorio_SmartPillbox.md)
+- [Relatório (Word)](docs/Relatorio_SmartPillbox.docx)
 - [Apresentação (PowerPoint)](docs/Apresentacao_Smart_Pillbox.pptx)
 - [Proposta inicial (PDF)](docs/Proposta_SmartPillbox.pdf)
 - [Código](src/Code_SmartPillbox.ino)
